@@ -1,19 +1,20 @@
-# MoodCars Vehicle Tools 🚗
+# MoodCars Tools Showcase 🚗
 
-A collection of vehicle tools developed using ASP.NET Core Web API and integrated with WordPress.
+A collection of vehicle tools developed for MoodCars using ASP.NET Core Web API and integrated with WordPress.
 
 ## Tools Included
 
 - VIN Decoder Tool
 - Car Color Code Tool
 
-## Technologies
+## Technologies Used
 
 - ASP.NET Core Web API
 - C#
 - SQL Server
+- HTML
+- CSS
 - JavaScript
-- HTML & CSS
 - WordPress
 
 ## Live Website
